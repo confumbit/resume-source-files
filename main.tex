@@ -147,24 +147,26 @@
 {AI Engineer}{Mar. 2023 -- Present}
 {Freelance (on Upwork) \& Fractal}{Remote}
 \resumeItemListStart
-\resumeItem{Delivered \textbf{10+ production applications} for Upwork and Fractal clients, covering full-stack development, deployment, testing, and workflow automation.}
+\resumeItem{Delivered \textbf{10+ production applications} for Upwork and Fractal clients, covering development, deployment, and testing.}
+\resumeItemListEnd
+\resumeProjectTitle{\textbf{WhatsApp Order Triage for a Retail Pharmacy Chain} | \emph{PyTorch, scikit-learn, Python} (\href{https://github.com/confumbit/whatsapp-order-parser}{\underline{GitHub}})}
+\resumeItemListStart
+\resumeItem{Simulated \textbf{confidence-based LLM handoff}, estimating \textbf{47.4\% fewer tokens used} (only 1 misclassified out of 530 positives in test) drastically reducing the LLM API cost.}
+\resumeItem{Grouped \textbf{17,498 WhatsApp messages} into conversation episodes; built order-relevance and fulfillment-status \textbf{silver labels} through LLM-assisted annotation and targeted human review.}
+\resumeItem{\textbf{Fine-tuned MuRIL with relevance and status heads}; benchmarked against word \& character TF-IDF vectorizer piped into an SVM classifier using customer-disjoint training, validation, and test splits.}
 \resumeItemListEnd
 \resumeProjectTitle{\textbf{Supplier Catalogue \& Order-Policy Assistant} | \emph{Python, FAISS, FastAPI, Ragas, Docker}}
 \resumeItemListStart
-\resumeItem{Built a Retrieval-Augmented Generation (RAG) assistant for queries about pack sizes, minimum quantities, delivery terms, and returns, citing supplier documents and flagging missing or conflicting terms.}
-\resumeItem{Indexed catalogue and policy passages by supplier, product code, and document version; compared \textbf{keyword and FAISS retrieval} for exact SKU lookups and natural-language questions.}
-\resumeItem{Built a \textbf{human-reviewed benchmark} covering ambiguous product codes, revised policies, and unsupported questions; evaluated answer support with Ragas and checked judge disagreements against annotated answers.}
-\resumeItem{Deployed search and answer endpoints with Dockerized FastAPI, measured latency and generation cost, and added \textbf{GitHub Actions regression checks} for retrieval and citation failures.}
+\resumeItem{Built a \textbf{RAG assistant} with supplier/SKU/version metadata, source citations, and conflicting-policy warnings; compared keyword and \textbf{FAISS retrieval}.}
+\resumeItem{Evaluated answer support with \textbf{Ragas and a human-reviewed benchmark}; served Dockerized FastAPI endpoints with GitHub Actions retrieval and citation regression checks.}
 \resumeItemListEnd
 \resumeSubheading
 {Machine Learning Engineer}{Oct. 2023 -- Apr. 2025}
 {Tagglabs Experimental Pvt. Ltd. (Contract)}{Gurugram, Haryana (Remote)}
-\resumeProjectTitle{\textbf{LOKA -- Location-based Discovery \& AR App} | \emph{Flutter, Django, OpenCV, C/C++} (\underline{\href{https://discoverloka.org/}{Live link}})}
+\resumeProjectTitle{\textbf{LOKA -- Location-based Discovery \& AR App} | \emph{Flutter, Django, OpenCV, C/C++} (\href{https://discoverloka.org/}{\underline{Live link}})}
 \resumeItemListStart
-\resumeItem{Engineered a real-time \textbf{30+ FPS computer vision pipeline} in C/C++ and OpenCV, normalizing heterogeneous mobile camera frame buffers and aspect ratios before native feature matching and AR overlay rendering.}
-\resumeItem{Extended and \textbf{open-sourced an OpenCV-based AR keypoint-matching plugin}, supporting multi-reference image tracking and coordinate mapping; the \href{https://pub.dev/packages/flutter_featurematching}{\underline{reusable package}} reached \textbf{670+ downloads in 30 days}.}
-\resumeItem{Built backend data and geospatial inference services with Django REST APIs to ingest, index, and serve community-contributed place imagery, metadata, for Android and iOS clients.}
-\resumeItem{\textbf{Led alpha delivery} of the location-aware mobile client, integrating on-device computer vision inference with backend APIs.}
+\resumeItem{Built a \textbf{30+ FPS camera-processing pipeline}, normalizing Android/iOS frame buffers for native OpenCV feature matching; led alpha delivery of the Flutter app and Django APIs.}
+\resumeItem{Extended an \textbf{OpenCV feature-matching plugin} with multiple reference images and AR match coordinates; published the \href{https://pub.dev/packages/flutter_featurematching}{\underline{package}}, reaching \textbf{700+ downloads in 30 days}.}
 \resumeItemListEnd
 \resumeSubHeadingListEnd
 
@@ -183,16 +185,16 @@
 \section{Achievements}
 \resumeSubHeadingListStart
 \item \small{\textbf{Erasmus Mundus Joint Master MATHS-DISC Fellowship} \hfill Mar. 2026\\
-European Union and affiliated universities}
+  European Union and affiliated universities}
 \item \small{\textbf{Master in Mathematics (ISI) and MSc Computer Science (CMI) Scholarships} \hfill Jun. 2026\\
-Indian Statistical Institute and Chennai Mathematical Institute, respectively}
+  Indian Statistical Institute and Chennai Mathematical Institute, respectively}
 \resumeSubHeadingListEnd
 
 %-----------PUBLICATIONS-----------
 \section{Publications}
 \resumeSubHeadingListStart
 \item \small{\href{https://doi.org/10.46753/pjmpa.2026.v01i01.001}{\underline{\textbf{Computable Analysis: Mathematical Foundations and Computability of Real Functions}}}\\
-Poincare Journal of Mathematical Physics \& Applications, 1(1), 2026, pp. 1--20; with Sujit Kumar.}
+  Poincare Journal of Mathematical Physics \& Applications, 1(1), 2026, pp. 1--20; with Sujit Kumar.}
 \resumeSubHeadingListEnd
 
 %-------------------------------------------
